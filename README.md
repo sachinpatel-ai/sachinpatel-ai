@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Sachin Patel
-**MCA AI & ML Student ||  Passionate about AI, Deep Learning, Python & Building Real-World Tech Projects ||Sachin Admin from India** 
+**MCA AI & ML Student ||  Passionate about AI, Deep Learning, Python & Building Real-World Tech Projects ** 
 
 Email Me 👉 ✉️ **sachinpatel.100r@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
